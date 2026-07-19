@@ -1,0 +1,9 @@
+workflow_name,department,current_process,bottleneck,optimized_solution,estimated_time_saved
+Employee Onboarding,Human Resources,Documents are checked manually and employee details are entered in different files,Slow document verification and repeated data entry,"Use AI document extraction, automatic verification and centralized employee records",4 Hours
+Invoice Processing,Finance,Invoices are verified manually before approval and payment,Duplicate invoices and delayed approval,"Use AI-based invoice validation, duplicate detection and approval alerts",5 Hours
+Customer Support,Customer Service,Customer queries are handled through emails and basic ticket assignment,Slow response and incorrect ticket assignment,"Use AI ticket classification, priority detection and automatic routing",3 Hours
+Leave Approval,Human Resources,Employees send leave requests by email and wait for manager approval,Approval delays and poor tracking,Use an automated leave portal with approval notifications and status tracking,2 Hours
+Recruitment,Human Resources,Recruiters manually review resumes and shortlist candidates,Time-consuming resume screening,"Use AI resume screening based on skills, experience and job requirements",6 Hours
+Inventory Management,Operations,Stock levels are checked manually using spreadsheets,Stock shortage and inaccurate records,"Use automated stock alerts, demand prediction and real-time inventory tracking",4 Hours
+Meeting Scheduling,Administration,Meetings are scheduled through multiple emails and follow-ups,Time conflicts and unnecessary communication,Use smart calendar integration to find available time slots automatically,2 Hours
+Customer Feedback Analysis,Marketing,Customer reviews are read manually to identify common problems,Large amount of feedback is difficult to analyze,Use AI sentiment analysis and topic detection to summarize customer feedback,5 Hours
